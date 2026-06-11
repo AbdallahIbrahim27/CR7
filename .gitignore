@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+*.local
+.DS_Store
+
+# The fetched artwork (250 webp, ~30MB) IS committed so the site deploys to any
+# static host without running the image pipeline there.
